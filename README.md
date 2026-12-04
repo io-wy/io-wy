@@ -1,10 +1,9 @@
 ## Hi there 👋
 
-I am io-wy! My study interests include, but are not limited to, Machine Learning（Engineering）and AI Infra（Inference）. Feel free to contact me via email at aglmter@outlook.com
+I am io-wy! I'm currently working on LLM Inference Infra, training & inference platforms, and ML Infra.
 
-Pursuing the interesting "tricks" and aesthetics
+Feel free to contact me via email at aglmter@outlook.com
 
-Open to tech talks,architecture reviews, and creative collaborations
 
 
 
